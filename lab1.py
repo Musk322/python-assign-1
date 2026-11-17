@@ -3,7 +3,7 @@
 #Date=07 oct,2025
 #Project:Building a calorie tracking console app
 
-print("welcome to daily calorie tracker")
+print("Welcome to daily calorie tracker")
 print("enter your daily calorie intake")
 meal=[]
 calorie=[]
