@@ -4,7 +4,7 @@
 #Project:Building a calorie tracking console app
 
 print("Welcome to daily calorie tracker")
-print("enter your daily calorie intake")
+print("Enter your daily calorie intake")
 meal=[]
 calorie=[]
 no=int(input("enter the number of meal you ate"))
